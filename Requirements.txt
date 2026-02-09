@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pymongo[srv]
+python-dotenv
+streamlit
+llama-index
+sentence-transformers
+pydantic
+requests
+numpy
+tqdm
